@@ -1,0 +1,30 @@
+[package]
+name = "tuyere"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["Molten Labs <hello@moltenlabs.dev>"]
+license = "MIT OR Apache-2.0"
+description = "A powerful TUI framework based on The Elm Architecture 🔮"
+repository = "https://github.com/moltenlabs/tuyere"
+homepage = "https://molten.dev"
+documentation = "https://docs.rs/tuyere"
+readme = "README.md"
+keywords = ["tui", "terminal", "elm", "framework", "cli"]
+categories = ["command-line-interface", "gui"]
+include = ["src/**/*", "Cargo.toml", "LICENSE-*", "README.md", "CHANGELOG.md"]
+
+[badges]
+maintenance = { status = "actively-developed" }
+
+[dependencies]
+glyphs = "0.1"
+molten_brand = { version = "0.1", optional = true }
+crossterm = "0.28"
+unicode-width = "0.1"
+
+[features]
+default = []
+brand = ["molten_brand"]
+
+[dev-dependencies]
